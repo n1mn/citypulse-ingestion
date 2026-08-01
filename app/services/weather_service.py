@@ -1,3 +1,10 @@
+"""
+Service layer for weather-related business operations.
+
+This module encapsulates database queries related to weather
+observations and serves as the bridge between the API layer
+and the persistence layer.
+"""
 from sqlalchemy import select
 from sqlalchemy.orm import joinedload
 
